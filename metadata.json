@@ -1,0 +1,6 @@
+{
+  "name": "صدى استوديو — تحويل النص إلى صوت واستنساخ الأصوات",
+  "description": "منصة عربية متكاملة لتحويل النص إلى صوت MP3 بأكثر من 36 صوتاً عربياً متنوعاً مع مختبر استنساخ الصوت واستوديو هندسة صوتية متقدم.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
